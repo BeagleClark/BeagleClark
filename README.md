@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I'm BeagleClark 🎧
 
-<!--
-**BeagleClark/BeagleClark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here for the commits. Network engineer.
 
-Here are some ideas to get you started:
+Hi there! Trying out new frameworks. Mostly Rust & WebAssembly. Into home labs and films. 🎲 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**When I'm not coding:** Enjoys reading papers and hot sauce. Happiest with a coffee and a blank page.
+
+**What I'm up to:** Exploring Linux; Around Cambridge USA; Building a data pipeline.
+
+**About me:** Network engineer · Python & Flask.
+
+**Toolbox:** `C & Linux` · `Python, Go & Rust` · `JavaScript & React` · `Lua` · `SQL & PostgreSQL` · `SQL` · `Go & Docker`
